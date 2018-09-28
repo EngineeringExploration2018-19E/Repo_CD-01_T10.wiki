@@ -58,3 +58,40 @@ This is a semi-automatic cylindrical screen printing machine with automatic regi
 c) YouTube: https://youtu.be/2IkKugEicjM
 
 The machine uses the laser as an engraving tool and Co2 as a laser source, to produce a permanent, highly detailed mark without actually touching the material. As compared to the traditional methods, laser engraving is a fast process enabling the user to engrave even the most complex designs with so much ease. The technique does not involve the use of inks which contact the surface and wear out, giving it an advantage over alternative engraving or marking technologies where inks have to be replaced regularly.
+
+![lasr6](https://user-images.githubusercontent.com/42499626/46232610-4d54ac80-c38d-11e8-9698-de3a187d874c.PNG)
+
+                               Fig 6. Laser engraving [6]
+
+ All the above solutions are present in the current day scenario. It has a large scale usage hence only its basic techniques and materials can be implemented in our need statement along with some creativity.
+
+3) DIY Projects:
+	Egg drawing robot- https://youtu.be/E9p_zA0w-XM
+
+	Cylinder printing machine- https://youtu.be/TAM_TpYtwH4
+
+	Homework writing machine- https://youtu.be/atkGcfnsK3A
+
+	Cylindrical screen printer- https://youtu.be/kBrTED4FvDM
+
+	Glass printing machine- https://youtu.be/vaW63UBwoao
+
+	3D Printer (vase)- https://youtu.be/pyFZKc356eQ
+
+	3D printer- https://www.instructables.com/id/3D-Printer-Working-Area-40x40x40cm/
+
+	Bottle screen printer- https://youtu.be/NMa1xyo8NMc
+
+	Decorative glass- https://youtu.be/S2ph9aGoI28
+
+	Digital mug heating printing machinery- https://youtu.be/XiZrzU41pGY
+
+All the information collected is recent n authentic to the best of our knowledge.
+
+4) Components, Sub-components and its working:
+The basic requirement is a cylindrical object on which the design should be made. Machine element refers to a basic component of a machine. These elements consist of three basic types:
+
+Structural components such as frame members, bearings, axles, splines, fasteners, seals, and lubricants.
+Mechanisms that control movement in various ways such as gear trains, belt or chain drives, linkages, cam and follower systems, including brakes and clutches.
+Control components such as buttons, switches, indicators, sensors, actuators and computer controllers.
+BEARING: A bearing is a machine element that constrains relative motion to the desired motion and reduces friction between moving parts. A ball bearing is a type of rolling-element bearing that uses balls to maintain the separation between the bearing races. The purpose of a ball bearing is to reduce rotational friction and support radial and axial loads. It achieves this by using at least three races to contain the balls and transmit the loads through the balls. In most applications, one race is stationary and the other is attached to the rotating assembly. As one of the bearing races rotates it causes the balls to rotate as well. Because the balls are rolling they have a much lower coefficient of friction than if two flat surfaces were sliding against each other. https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/BallBearing.gif/220px-BallBearing.gif
