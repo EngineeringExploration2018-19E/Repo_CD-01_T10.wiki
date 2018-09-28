@@ -43,3 +43,7 @@ https://www.jjrobots.com/sphere-o-bot-jjrobots-version/
 
 The EggBot is a simple 2 axis drawing machine. It is a compact, easy to use, open-source art robot that can draw on cylindrical or egg-shaped objects. It is adjustable and is designed to draw on all kinds of things that are normally impossible to print on. The pen lift mechanism is a quiet and reliable servo (SG90) motor. It is easy to assemble in an hour or so, and only requires a couple of basic tools like miniature Phillips-head and flathead screwdrivers. The EggBot is not just a cool gadget; it’s also a great introduction to CNC (computer numerical control) and do-it-yourself robotics.
 
+![egg4](https://user-images.githubusercontent.com/42499626/46232182-f5697600-c38b-11e8-8f6a-25a7a257775c.PNG)
+
+                             Fig 4. EggBot [4]
+
