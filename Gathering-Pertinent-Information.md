@@ -66,6 +66,7 @@ The machine uses the laser as an engraving tool and Co2 as a laser source, to pr
  All the above solutions are present in the current day scenario. It has a large scale usage hence only its basic techniques and materials can be implemented in our need statement along with some creativity.
 
 3) DIY Projects:
+
 	Egg drawing robot- https://youtu.be/E9p_zA0w-XM
 
 	Cylinder printing machine- https://youtu.be/TAM_TpYtwH4
@@ -89,9 +90,13 @@ The machine uses the laser as an engraving tool and Co2 as a laser source, to pr
 All the information collected is recent n authentic to the best of our knowledge.
 
 4) Components, Sub-components and its working:
+
 The basic requirement is a cylindrical object on which the design should be made. Machine element refers to a basic component of a machine. These elements consist of three basic types:
 
-Structural components such as frame members, bearings, axles, splines, fasteners, seals, and lubricants.
-Mechanisms that control movement in various ways such as gear trains, belt or chain drives, linkages, cam and follower systems, including brakes and clutches.
-Control components such as buttons, switches, indicators, sensors, actuators and computer controllers.
+1)Structural components such as frame members, bearings, axles, splines, fasteners, seals, and lubricants.
+
+2)Mechanisms that control movement in various ways such as gear trains, belt or chain drives, linkages, cam and follower systems, including brakes and clutches.
+
+3)Control components such as buttons, switches, indicators, sensors, actuators and computer controllers.
+
 BEARING: A bearing is a machine element that constrains relative motion to the desired motion and reduces friction between moving parts. A ball bearing is a type of rolling-element bearing that uses balls to maintain the separation between the bearing races. The purpose of a ball bearing is to reduce rotational friction and support radial and axial loads. It achieves this by using at least three races to contain the balls and transmit the loads through the balls. In most applications, one race is stationary and the other is attached to the rotating assembly. As one of the bearing races rotates it causes the balls to rotate as well. Because the balls are rolling they have a much lower coefficient of friction than if two flat surfaces were sliding against each other. https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/BallBearing.gif/220px-BallBearing.gif
