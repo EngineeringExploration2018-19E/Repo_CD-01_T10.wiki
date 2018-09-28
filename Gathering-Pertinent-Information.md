@@ -1,0 +1,15 @@
+GATHERING PERTINENT INFORMATION
+
+Projects in every field depend on technical mastery and the thorough application of the tools and techniques of project management, but these projects require more than one person; they depend on team work.
+
+--NEED STATEMENT 1--
+
+Design an attractive machine which creates patterns/designs on a cylindrical object that is user friendly, portable, affordable and it should create designs using two colours in a particular manner in given time. It should also indicate the end of the process with a beep or display message.
+
+1) Information sources:
+
+•	YouTube: https://youtu.be/3ohDaX4uxKY
+              
+http://eleksdraw.eleksmaker.com/
+
+This is a pen plotter machine which is used for writing as well as creating patterns. The writing can be completely customized with the help of suitable software and increases creativity. It has an easy way to attach any pen as it is adjustable. It has a fully compatible control board with GRBL software. It makes use of 42 stepper motor, support software like T2 laser, Benbox, ElexCAM etc. It’s is dual purpose machine which is appropriate for usage in many sectors. This gives an idea about the creativity and content which can be applied to our need statement.
