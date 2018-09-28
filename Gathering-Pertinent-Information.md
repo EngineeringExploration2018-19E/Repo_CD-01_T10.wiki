@@ -13,3 +13,7 @@ Design an attractive machine which creates patterns/designs on a cylindrical obj
 http://eleksdraw.eleksmaker.com/
 
 This is a pen plotter machine which is used for writing as well as creating patterns. The writing can be completely customized with the help of suitable software and increases creativity. It has an easy way to attach any pen as it is adjustable. It has a fully compatible control board with GRBL software. It makes use of 42 stepper motor, support software like T2 laser, Benbox, ElexCAM etc. It’s is dual purpose machine which is appropriate for usage in many sectors. This gives an idea about the creativity and content which can be applied to our need statement.
+
+![pen](https://user-images.githubusercontent.com/42499626/46231128-6e66ce80-c388-11e8-88a1-0eacbfe151a3.PNG)
+
+                              Fig 1. Pen plotter machine [1]
