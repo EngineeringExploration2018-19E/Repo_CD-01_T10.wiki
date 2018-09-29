@@ -101,4 +101,10 @@ The basic requirement is a cylindrical object on which the design should be made
 
 BEARING: A bearing is a machine element that constrains relative motion to the desired motion and reduces friction between moving parts. A ball bearing is a type of rolling-element bearing that uses balls to maintain the separation between the bearing races. The purpose of a ball bearing is to reduce rotational friction and support radial and axial loads. It achieves this by using at least three races to contain the balls and transmit the loads through the balls. In most applications, one race is stationary and the other is attached to the rotating assembly. As one of the bearing races rotates it causes the balls to rotate as well. Because the balls are rolling they have a much lower coefficient of friction than if two flat surfaces were sliding against each other. https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/BallBearing.gif/220px-BallBearing.gif
 
+![gear8](https://user-images.githubusercontent.com/42499626/46241792-76e8f480-c3dc-11e8-871c-75028579f425.PNG)
+
                     Fig 8. Gear device [8]
+
+SHEET METAL: Sheet metal is metal formed by an industrial process into thin, flat pieces. Sheet metal is one of the fundamental forms used in metal working and it can be cut and bent into a variety of shapes. There are many different metals that can be made into sheet metal, such as aluminium, brass, copper, steel, tin, nickel and titanium
+
+                          Fig 9. Sheet metal [9]
