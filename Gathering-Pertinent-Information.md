@@ -100,3 +100,5 @@ The basic requirement is a cylindrical object on which the design should be made
 3)Control components such as buttons, switches, indicators, sensors, actuators and computer controllers.
 
 BEARING: A bearing is a machine element that constrains relative motion to the desired motion and reduces friction between moving parts. A ball bearing is a type of rolling-element bearing that uses balls to maintain the separation between the bearing races. The purpose of a ball bearing is to reduce rotational friction and support radial and axial loads. It achieves this by using at least three races to contain the balls and transmit the loads through the balls. In most applications, one race is stationary and the other is attached to the rotating assembly. As one of the bearing races rotates it causes the balls to rotate as well. Because the balls are rolling they have a much lower coefficient of friction than if two flat surfaces were sliding against each other. https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/BallBearing.gif/220px-BallBearing.gif
+
+                    Fig 8. Gear device [8]
