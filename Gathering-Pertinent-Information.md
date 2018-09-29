@@ -114,3 +114,7 @@ SHEET METAL: Sheet metal is metal formed by an industrial process into thin, fla
 
 ARDUINO: The Arduino UNO is a widely used open-source microcontroller. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards and other circuits. It’s an essential component of automated machines aiming to provide a low-cost and easy way to create devices that interact with their environment using sensors and actuators.
 
+![ardo10](https://user-images.githubusercontent.com/42499626/46241829-01c9ef00-c3dd-11e8-8a52-d0fdee37d9a6.PNG)
+
+                                Fig 10. Arduino [10]
+
