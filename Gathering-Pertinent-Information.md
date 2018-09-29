@@ -103,8 +103,14 @@ BEARING: A bearing is a machine element that constrains relative motion to the d
 
 ![gear8](https://user-images.githubusercontent.com/42499626/46241792-76e8f480-c3dc-11e8-871c-75028579f425.PNG)
 
-                    Fig 8. Gear device [8]
+                           Fig 8. Gear device [8]
 
 SHEET METAL: Sheet metal is metal formed by an industrial process into thin, flat pieces. Sheet metal is one of the fundamental forms used in metal working and it can be cut and bent into a variety of shapes. There are many different metals that can be made into sheet metal, such as aluminium, brass, copper, steel, tin, nickel and titanium
 
+![shet9](https://user-images.githubusercontent.com/42499626/46241819-cd563300-c3dc-11e8-993c-44de1be5d5aa.PNG)
+
+
                           Fig 9. Sheet metal [9]
+
+ARDUINO: The Arduino UNO is a widely used open-source microcontroller. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards and other circuits. It’s an essential component of automated machines aiming to provide a low-cost and easy way to create devices that interact with their environment using sensors and actuators.
+
