@@ -17,7 +17,38 @@
 
 ![ed2morph](https://user-images.githubusercontent.com/43024395/46257308-0671ce80-c4d5-11e8-94ef-36eba4a03878.PNG)
 
-Task 2.7:  Draw the four conceptual models below.
+### Task 2.7:  Draw the four conceptual models below.
 
-Design 1
+## Design 1
+
+
+
+![img_20180921_174214](https://user-images.githubusercontent.com/43024395/46257350-b47d7880-c4d5-11e8-8d6c-8dbee340bf99.jpg)
+
+
+
+## Design 2
+
+
+
+
+![img_20180921_174341](https://user-images.githubusercontent.com/43024395/46257365-e989cb00-c4d5-11e8-9bdd-360a3e9c8d0c.jpg)
+
+
+
+## Design 3
+
+
+
+
+![img-20180921-wa0052](https://user-images.githubusercontent.com/43024395/46257372-fad2d780-c4d5-11e8-856b-af659afffd2b.jpg)
+
+
+
+## Design 4
+
+
+
+
+![whatsapp image 2018-09-29 at 00 52 21](https://user-images.githubusercontent.com/43024395/46257374-00302200-c4d6-11e8-8b01-bcb8dbdb75b2.jpeg)
 
