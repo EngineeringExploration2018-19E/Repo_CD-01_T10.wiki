@@ -1,12 +1,12 @@
-GATHERING PERTINENT INFORMATION
+# GATHERING PERTINENT INFORMATION
 
 Projects in every field depend on technical mastery and the thorough application of the tools and techniques of project management, but these projects require more than one person; they depend on team work.
 
---NEED STATEMENT 1--
+## --NEED STATEMENT 1--
 
 Design an attractive machine which creates patterns/designs on a cylindrical object that is user friendly, portable, affordable and it should create designs using two colours in a particular manner in given time. It should also indicate the end of the process with a beep or display message.
 
-1) Information sources:
+## 1) Information sources:
 
 •	YouTube: https://youtu.be/3ohDaX4uxKY
               
@@ -34,7 +34,7 @@ It’s a plotclock drawing robot which plots time. It makes use of a marker and 
 
                              Fig 3. Plotclock [3]
 
-2) Existing solutions to the Problem:
+## 2) Existing solutions to the Problem:
 Different methodologies can be followed to create required designs/patterns on cylindrical objects. The right approach may differ according to the need of the user. Some methods include:
 
 a) YouTube: https://youtu.be/410VteH7JpM
@@ -65,7 +65,8 @@ The machine uses the laser as an engraving tool and Co2 as a laser source, to pr
 
  All the above solutions are present in the current day scenario. It has a large scale usage hence only its basic techniques and materials can be implemented in our need statement along with some creativity.
 
-3) DIY Projects:
+
+## 3) DIY Projects:
 
 	Egg drawing robot- https://youtu.be/E9p_zA0w-XM
 
@@ -89,7 +90,7 @@ The machine uses the laser as an engraving tool and Co2 as a laser source, to pr
 
 All the information collected is recent n authentic to the best of our knowledge.
 
-4) Components, Sub-components and its working:
+## 4) Components, Sub-components and its working:
 
 The basic requirement is a cylindrical object on which the design should be made. Machine element refers to a basic component of a machine. These elements consist of three basic types:
 
@@ -125,11 +126,13 @@ SWITCHES: An electrical device which is used to break the circuit, interrupting 
                          Fig 11. Switches [11]
 
 
-DC MOTOR: Small DC motors are used in tools, toys, and appliances. DC motors are electric motors that are powered by direct current (DC), such as from a battery or DC power supply and it converts electrical to mechanical energy. It’s the essential component for running machines. Speed/torque characteristics of D.C. motors are much more superior to that of A.C. motors.
+ DC MOTOR: Small DC motors are used in tools, toys, and appliances. DC motors are electric motors that are powered by direct current (DC), such as from a battery or DC power supply and it converts electrical to mechanical energy. It’s the essential component for running machines. Speed/torque characteristics of D.C. motors are much more superior to that of A.C. motors.
 
 ![dcmt12](https://user-images.githubusercontent.com/42499626/46256531-b0e3f480-c4c9-11e8-8413-2ca1b47554b6.PNG)
 
                           Fig 12. DC motor [12]
+
+
 
                  Table 1. Information collected by various sources for mechanical components
 
@@ -145,7 +148,9 @@ Links - https://dir.indiamart.com/industry/mechanical-components.html
           http://www.directindustry.com/cat/standard-mechanical-components-B.html
 
 
+
               Table 2. Information collected by various sources for electronic components
+
 
 |Sl.no| Components |  Mechanism  | Links|
 |------|------------|------------|--------|
@@ -158,13 +163,13 @@ Links - https://dir.indiamart.com/industry/mechanical-components.html
 Links- http://www.efxkits.com/blog/major-electrical-electronic-components/
 
 
-### 6) Direct solution with brief description: 
+## 6) Direct solution with brief description: 
 
 a) CNC programming (Computer Numerical Control Programming) is utilized by manufacturers to create program instructions for computers to control a machine tool. CNC is highly involved in the manufacturing process and improves automation as well as flex
 
 ![cnc13](https://user-images.githubusercontent.com/42499626/45901301-11a36b00-be00-11e8-8076-29db55c0b289.PNG)
 
-            Fig 13.  CNC programming machine [13]
+                Fig 13.  CNC programming machine [13]
 
 b) All the CNC machines are designed with the help of finite elements program. The key to obtain a good design is to make the design under a stiffness criterion.
 Need to identify the axes and their related range and precision. Then identify bearings and actuation. It should have high stiffness per axis depending on the precision of the movement required. Add the right controller with higher resolution than the mechanical resolution.    
@@ -172,7 +177,7 @@ Need to identify the axes and their related range and precision. Then identify b
 
 ![cnc14](https://user-images.githubusercontent.com/42499626/45901387-5b8c5100-be00-11e8-936d-11f997d1ebdb.PNG)
 
-            Fig 14. CNC design [14]
+                        Fig 14. CNC design [14]
 
  c)   YouTube:  https://youtu.be/Cyxx3uo8FtA
 
@@ -180,7 +185,7 @@ Laser designing machine:
 This laser machine creates designs using high temperature on stainless steel. Used in large scale industries. It’s used for precise cutting. The laser beam melts the material making the process easier. 
 
 
-### 7. Observations around us pertaining to our projects
+## 7) Observations around us pertaining to our projects
 
 a) Lathe machine:   Used in our workshop which is used in shaping and making patterns on cylindrical objects. Similar methodology is used for machine making which creates designs on cylindrical objects.
 
@@ -205,15 +210,15 @@ d) Engraving machine: Printing can be done directly on packaging items such as w
 
 ![enggr18](https://user-images.githubusercontent.com/42499626/45902137-2d5c4080-be03-11e8-8fc5-f36a3e05602f.PNG)
 
-            Fig 18. Engraving machine [18]
+             Fig 18. Engraving machine [18]
 
 e) Flower vase design: The patterns and the designs will help us to get an idea about what kind of design can be done. From the local market we can easily get a flower vase.
 
 ![vase19](https://user-images.githubusercontent.com/42499626/45902233-84faac00-be03-11e8-987c-4e7ec176b18e.PNG)
 
-             Fig 19. Designed vase [19]
+              Fig 19. Designed vase [19]
 
-### 8)  Estimated Cost: 
+## 8)  Estimated Cost: 
 
 The total estimated cost can range from ₹ 2500-3500. The requirements may differ according to factors such as cost of components, time constraint, functional efficiency etc. when the project is actually put into practical form. Assumptions are made based on standard quality of machine parts, assembling facility setup. Costing of the initial stage of a project will usually have lots of inaccuracies. Another reason is that many things can and will change during subsequent designs.
 
@@ -234,7 +239,7 @@ e)	Stable
 
 
 
-### References: 
+## References: 
 
 1)https://ae01.alicdn.com/kf/HTB1XZ5dSFXXXXXwXXXXq6xXFXXXg/EleksMaker-EleksDraw-500-mW-Mini-XY-2-Eixos-CNC-A-Laser-DIY-M-quina-de-Desenho.jpg
 
