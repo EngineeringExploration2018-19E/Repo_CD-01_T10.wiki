@@ -120,9 +120,9 @@ ARDUINO: The Arduino UNO is a widely used open-source microcontroller. The board
 
 SWITCHES: An electrical device which is used to break the circuit, interrupting the current and to supply the current from one conductor to another conductor. It regulates the machine with on-off mechanism. The mechanism of a switch removes or restores the conducting path in a circuit when it is operated. A switch will have one or more sets of contacts, which may operate simultaneously, sequentially, or alternately.
 
+![swtch11](https://user-images.githubusercontent.com/42499626/46256514-78dcb180-c4c9-11e8-852e-1f7eb36074c9.PNG)
 
-
-             Fig 11. Switches [11]
+                         Fig 11. Switches [11]
 
 
 DC MOTOR: Small DC motors are used in tools, toys, and appliances. DC motors are electric motors that are powered by direct current (DC), such as from a battery or DC power supply and it converts electrical to mechanical energy. It’s the essential component for running machines. Speed/torque characteristics of D.C. motors are much more superior to that of A.C. motors.
