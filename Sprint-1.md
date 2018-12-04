@@ -1,4 +1,4 @@
-### Bill of materials
+# Bill of materials
 |     Name of the consumable   |       Specification              | Quantity |
 |--------------|--------------|-------------|
 |Acrylic sheet| 4mm thickness|       |
@@ -7,4 +7,6 @@
 | Nut bolt| 
 
 
-Circuit diagram
+# Circuit diagram
+
+![sprint1 circuit](https://user-images.githubusercontent.com/42499626/49466111-3c109c00-f825-11e8-87a1-b0f327f68d5a.PNG)
