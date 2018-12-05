@@ -15,10 +15,16 @@ Cylindrical object holder part
 ## Bill of materials
 |     Name of the consumable   |       Specification              | Quantity |
 |--------------|--------------|-------------|
-|Acrylic sheet| 4mm thickness|       |
+|Acrylic sheet| 4mm thickness, 14x7cm|  3     |
 |Nylon rod| 6mm thick 10cm| 1|
 | L clamp| 1/2 inch|6|
-| Nut bolt| 
+| Nut bolt| M5x25mm | 12|
+| Nut bolt | M3x15mm| 8|
+| Bolt | 8mm | 4 |
+| Spring | 1.5cm diameter x 5cm| 1|
+|Steel stud | 8mm x 10cm | 1|
+| Nylon rod | 16mm x 1cm | 2 |
+| hollow aluminium rod | 10mm x 5cm | 1 |
 
 # BUILDING PHASE
 
