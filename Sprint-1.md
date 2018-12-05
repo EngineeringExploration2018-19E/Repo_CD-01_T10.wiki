@@ -11,6 +11,10 @@ Cylindrical object holder part
 
 ![sprint1 circuit](https://user-images.githubusercontent.com/42499626/49466111-3c109c00-f825-11e8-87a1-b0f327f68d5a.PNG)
 
+## Flowchart
+
+![s1_flowchart](https://user-images.githubusercontent.com/42499626/49500461-c2b19180-f896-11e8-83b9-4467eae588e5.jpg)
+
 
 ## Bill of materials
 |     Name of the consumable   |       Specification              | Quantity |
