@@ -32,8 +32,13 @@ Cylindrical object holder part
 
 # BUILDING PHASE
 
-## Fabrication plan
+## Fabricated plan
 A 4mm acrylic sheet was used for the stand which held the cylindrical object (i.e egg). Dimensions of the stepper motor and its hole was taken for developing the required stand of acrylic sheet. 3 stands were utilized among which 2 were used for holding the egg in position and the other for holding the pen with its holder. L-clamps were used to strengthen the stand with the foam board base.
+
+## Fabricated subsystem
+
+![s1_model](https://user-images.githubusercontent.com/42499626/49501602-47051400-f899-11e8-8c80-4cd84c7d1c63.jpg)
+
 
 # TESTING PHASE
 
