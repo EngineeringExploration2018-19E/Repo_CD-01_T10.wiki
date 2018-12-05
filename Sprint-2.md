@@ -23,3 +23,15 @@ Pen holder part
 
 
 ## Bill of materials
+
+|Name of the consumable | Specifications | Quantity|
+|-----------|--------------|-------------|
+|Acrylic sheet| 10 x 7cm|1|
+|Nylon rod| 14mm x 2cm| 1|
+|Drill bit|1mm|1|
+
+# BUILDING PHASE
+
+## Fabricated plan
+
+## Fabricated subsystem
