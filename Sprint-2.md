@@ -18,4 +18,8 @@ Pen holder part
 
 ## Flowchart
 
+![s2_flowchart 297](https://user-images.githubusercontent.com/43024395/49505339-90596180-f8a1-11e8-9333-6a4c62e5246c.jpg)
+
+
+
 ## Bill of materials
