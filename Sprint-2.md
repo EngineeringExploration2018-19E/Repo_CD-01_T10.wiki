@@ -8,6 +8,10 @@ Pen holder part
 ![s2 drawing](https://user-images.githubusercontent.com/43024395/49504895-a0bd0c80-f8a0-11e8-97fa-63f8fd98fb17.jpg)
 
 ## 3D drawing
+
+![s2_3dmodel 303](https://user-images.githubusercontent.com/43024395/49505203-3f496d80-f8a1-11e8-8fa7-6d3e255ab2a2.JPG)
+
+
  
 ## Circuit diagram
 ![sprint 2 circuit](https://user-images.githubusercontent.com/42499626/49467880-79772880-f829-11e8-89e6-c99b771b83c7.PNG)
