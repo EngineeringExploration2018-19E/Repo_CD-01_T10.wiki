@@ -39,6 +39,6 @@ At the end of sprint 1, the required stands were intact with the foam board base
 
 ## Test results
 
-After the integration of required parts, the stepper motors were connected with arduino uno and suitable program was chosen. The motors worked as per requirement thereby we were able to successfully complete sprint 1. 
+After the integration of required parts, the stepper motors were connected with arduino uno, L298N driver and suitable program was chosen. The motors worked as per requirement thereby we were able to successfully complete sprint 1. 
 
 
