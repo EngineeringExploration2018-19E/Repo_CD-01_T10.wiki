@@ -23,7 +23,7 @@ Pen holder part
 
 
 ## Bill of materials
-
+## 
 |Name of the consumable | Specifications | Quantity|
 |-----------|--------------|-------------|
 |Acrylic sheet| 10 x 7cm|1|
@@ -35,3 +35,12 @@ Pen holder part
 ## Fabricated plan
 
 ## Fabricated subsystem
+
+![s2_model 298](https://user-images.githubusercontent.com/43024395/49506022-0611fd00-f8a3-11e8-9ae5-f817bb66117f.jpg)
+
+# TESTING PHASE
+
+## Testing plan
+## Test results
+
+
