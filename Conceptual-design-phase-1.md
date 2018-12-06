@@ -50,5 +50,6 @@
 
 
 
-![whatsapp image 2018-09-29 at 00 52 21](https://user-images.githubusercontent.com/43024395/46257374-00302200-c4d6-11e8-8b01-bcb8dbdb75b2.jpeg)
+![eggbot drawing](https://user-images.githubusercontent.com/43024395/49605539-bcb2d200-f9b6-11e8-9f60-60ea8d10ab1d.jpeg)
+
 
