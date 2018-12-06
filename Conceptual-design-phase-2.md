@@ -27,8 +27,9 @@
 * Screen Printing is a technique of transferring ink onto a substrate.   
 * Screen printing prints the design on cylinder.
 ## Design 4
-### Pen Plotter 
- ![e](https://user-images.githubusercontent.com/42574509/45894884-5b368a80-bded-11e8-9aa0-b882b0ad1c6b.jpg)
+### Eggbot
+ ![eggbot drawing](https://user-images.githubusercontent.com/43024395/49605539-bcb2d200-f9b6-11e8-9f60-60ea8d10ab1d.jpeg)
+
 * The pen plotter is used for vector graphics.
 * It uses bipolar coordination using a pen
 
