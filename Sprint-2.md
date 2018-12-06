@@ -23,16 +23,21 @@ Pen holder part
 
 
 ## Bill of materials
-## 
-|Name of the consumable | Specifications | Quantity|
+
+| Name of the consumable | Specifications | Quantity|
 |-----------|--------------|-------------|
 |Acrylic sheet| 10 x 7cm|1|
+|Acrylic sheet | 14 x 7cm|1|
 |Nylon rod| 14mm x 2cm| 1|
 |Drill bit|1mm|1|
+| Nut bolt| M5 x 25mm| 4 |
+| Nut bolt | M3 x 15mm | 4 |
 
 # BUILDING PHASE
 
 ## Fabricated plan
+
+A 4mm acrylic sheet was used to hold the stepper motor. The stepper motor shaft was attached to a pen holder with the help of nylon rod. L-clamps were used to strengthen the stand with the foam board. We selected a marker pen for creating pattern on the egg. A servo motor is attached near the pen holder which helps in the upward and downward movement of pen thereby creating patterns. 
 
 ## Fabricated subsystem
 
@@ -41,6 +46,11 @@ Pen holder part
 # TESTING PHASE
 
 ## Testing plan
+
+At the end of sprint 2, we could make our project stable to enable its working.
+
 ## Test results
+
+After the integration of all parts, stepper motors were connected to the L298N drivers along with arduino uno and servo motor to the arduino and the suitable program was written. The marker pen made patterns as per our requirement. Thereby we successfully completed sprint 2. 
 
 
