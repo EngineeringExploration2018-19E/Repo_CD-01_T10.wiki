@@ -25,7 +25,7 @@ Cylindrical object holder part
 |     Name of the consumable   |       Specification              | Quantity |
 |--------------|--------------|-------------|
 |Acrylic sheet| 4mm thickness, 14x7cm|  2    |
-| L clamp| 1/2 inch|6|
+| L clamp| 1/2 inch|4|
 | Nut bolt| M5x25mm | 8|
 | Nut bolt | M3x15mm| 4|
 | Bolt | 8mm | 4 |
