@@ -17,5 +17,5 @@
 
 ## Test plan
 
-Sprint 3 is the final part of the entire working model. It's the integration of sprint 1 and sprint 2 
+Sprint 3 is the final part of the entire working model. It's the integration of sprint 1 and sprint2
 
