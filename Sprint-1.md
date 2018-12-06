@@ -24,21 +24,21 @@ Cylindrical object holder part
 ## Bill of materials
 |     Name of the consumable   |       Specification              | Quantity |
 |--------------|--------------|-------------|
-|Acrylic sheet| 4mm thickness, 14x7cm|  3     |
-|Nylon rod| 6mm thick 10cm| 1|
+|Acrylic sheet| 4mm thickness, 14x7cm|  2    |
 | L clamp| 1/2 inch|6|
-| Nut bolt| M5x25mm | 12|
-| Nut bolt | M3x15mm| 8|
+| Nut bolt| M5x25mm | 8|
+| Nut bolt | M3x15mm| 4|
 | Bolt | 8mm | 4 |
 | Spring | 1.5cm diameter x 5cm| 1|
 |Steel stud | 8mm x 10cm | 1|
 | Nylon rod | 16mm x 1cm | 2 |
 | hollow aluminium rod | 10mm x 5cm | 1 |
+| Holder | - |1|
 
 # BUILDING PHASE
 
 ## Fabricated plan
-A 4mm acrylic sheet was used for the stand which held the cylindrical object (i.e egg). Dimensions of the stepper motor and its hole was taken for developing the required stand of acrylic sheet. 3 stands were utilized among which 2 were used for holding the egg in position and the other for holding the pen with its holder. L-clamps were used to strengthen the stand with the foam board base.
+A 4mm acrylic sheet was used for the stand which held the cylindrical object (i.e egg). Dimensions of the stepper motor and its hole was taken for developing the required stand of acrylic sheet. 2 stands were utilized which were used for holding the egg in position. L-clamps were used to strengthen the stand with the foam board base. We fixed the position of egg With the help of spring, eraser piece and holder. 
 
 ## Fabricated subsystem
 
@@ -49,7 +49,7 @@ A 4mm acrylic sheet was used for the stand which held the cylindrical object (i.
 
 ## Testing plan
 
-At the end of sprint 1, the required stands were intact with the foam board base. It could withstand the weight of stepper motors which were fixed on 1 side of adjacent stands.
+At the end of sprint 1, the required stands were intact with the foam board base. It could withstand the weight of stepper motor. The egg was held in position.
 
 ## Test results
 
